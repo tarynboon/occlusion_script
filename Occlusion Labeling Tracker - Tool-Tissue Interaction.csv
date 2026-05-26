@@ -1,0 +1,708 @@
+Name,Duration,Labeler Initials,Tool-Tissue Interaction Occlusion,Other Notes
+Grid_Iron_Closure_Clip_30s_3,30 sec,AB,"0:00 
+Finger occludes needle driver complex. 
+
+0:13 – 0:15
+Shadow of hand occludes clamp.
+
+0:14 – 0:17
+Needle driver complex occludes retractor.
+
+0:29 – 0:30
+Shadow occludes retractor.",This clip shows shadow-based occlusion rather than direct hand/instrument blockage; grainy footage is a major issue
+RU-A1037_Clip_22m58s_Synced,30 sec,AB,"0:00 – 0:02
+Hand and bright light occludes forceps
+
+0:10
+Staple gun occludes forceps, forceps
+
+0:11 – 0:17
+Staple gun and arm occludes forceps.
+
+0:18 – 0:20
+Staple gun occludes forceps.
+",Bright light makes it difficult to distinguish the surgeon’s hand and the operative field for much of the clip.
+capt1_20250612-193210_CLIP_02m30s,30-sec,AB,"0:00 – 0:02
+Bright light + head occludes the entire field
+
+0:04 – 0:15
+Bright light + head occludes retractor, needle driver, forceps
+
+0:18
+Head occludes the entire field
+
+0:22 – 0:23
+Bright light occludes the entire field","Lighting in this clip is especially intense, with glare significantly impacting visibility."
+[TISSUES] capt1_20250612-193210_CLIP_08m50s,30-sec,AB,"0:01
+Fingers occludes the retractor.
+
+0:03
+Finger occludes the retractor.
+
+0:05 – 0:09
+Finger occludes the tip of scissors.",
+ capt1_20250612-193210_CLIP_20m30s,30-sec,AB,"0:12 – 0:26
+Head occludes forceps, forceps.
+
+0:27
+Bright light occludes staple gun, forceps
+
+0:28 – 0:30
+Head occludes staple gun, forceps, forceps",
+Grid_Iron_Closure_Clip_30s_2,30 sec,AB,"0:01 – 0:04
+Hand occludes retractor.
+
+0:08 – 0:09
+Hand occludes retractor.
+
+0:11
+Hand occludes retractor.
+
+0:13
+Hand occludes retractor.
+
+0:15
+Hand occludes retractor.","Video is very pixelated, reducing clarity.
+
+At 0:18, the video appears to fast-forward, jumping to a different part of the wound closure procedure."
+capt1_20250612-193210_CLIP_03m47s,30-sec,AB,"0:04 – 0:05
+Hand occludes the flat retractor.
+
+0:06
+Hand occludes flat retractor.
+
+0:28
+Hand occludes flat retractor.",
+Laparotomy_8min30sec_Synced,30-sec,AB,"0:11 – 0:12
+Hand occludes needle driver complex, clamp
+
+0:12 – 0:13
+Body occludes needle driver complex, forceps
+
+0:18
+Body occludes needle driver complex, forceps
+
+0:20 – 0:21
+Body occludes needle driver complex","bright light reduces visibility, making tissue difficult to distinguish.
+"
+Grid_Iron_Closure_Clip_30s,30 sec,AB,"0:13 – 0:17
+Hand and needle driver complex together occlude forceps.
+
+0:24 – 0:26
+Hand and needle driver complex occlude clamp","Lighting in this clip is unique: it creates shadows that intermittently fall across the wound; Video quality is very grainy, which will likely impact the ability of SAM2 (or similar algorithms) to detect tool–tissue interactions accurately."
+capt1_20250612-193210_CLIP_13m40s,30-sec,AB,"0:20
+Hand occludes retractor",
+[TOOLS] Laparotomy_3min49sec_Synced,30 sec,AB,"0:26 – 0:29
+Computer generated banner occludes retractor.","Overall video quality is poor: blurry image and slightly bright lighting.
+
+Surgeon’s hands are actively being used as tools throughout and are not counted as occlusion.
+
+This occlusion is artificial, caused by an added video overlay rather than the camera angle or surgical activity."
+Learn_How_To_Suture_random2min_resynced,120 sec,AB,"0:04
+Forceps occludes needle driver complex.","The procedure ends at 1:41.
+
+Video then flashes to a new procedure at 1:48.
+
+Video is very clean with minimal occlusion.
+
+Likely an educational recording where deliberate effort was made to avoid obstructing the field of view.
+
+Not representative of typical clinical occlusion patterns."
+Male_Breast_Reduction_random2min_resynced_clip3,120 sec,AB,"0:29 – 0:32
+Hand and forceps occlude needle driver complex","1:16
+General note: Video skips ahead to a different part of the procedure.
+
+Camera movement makes analysis somewhat difficult.
+
+Very minimal occlusion throughout.
+
+Recording appears designed to deliberately avoid occluding tool–tissue interactions — likely educational intent.
+
+Few tools present compared to typical procedural clips."
+[TISSUES] capt1_20250407-125030_trimmed_synced_9m59s_clip,30 sec,AB,"0:04
+Thumb occludes flat retractor
+
+0:06 – 0:09
+Thumb occludes flat retractor
+
+0:10
+Hand occludes retractor, retractor, forceps
+
+0:11 – 0:15
+Hand occludes needle driver complex, retractor, retractor, forceps, flat retractor
+
+0:16 – 0:17
+A thumb occludes retractor, forceps
+
+0:18 – 0:19
+Thumb occludes retractor
+
+0:20 – 0:22
+Hand occludes flat retractor, needle driver complex, forceps
+
+0:23
+Hand occludes forceps, needle driver complex
+
+0:24 – 0:25
+Hand occludes flat retractor, needle driver, needle, forceps.
+
+0:26
+Finger occludes retractor
+
+0:26 – 0:27
+Hand occludes flat retractor, needle driver, needle, forceps.
+
+0:27
+Hand occludes flat retractor
+
+0:28
+Hand occludes retractor
+
+0:28 – 0:30
+Top of a forceps occludes retractor.",
+RU-1042_Clip_14m20s_Synced,30 sec,AB,"0:00
+Hand occludes clamp
+
+0:15
+Hand occludes clamp
+
+0:17 – 0:20
+Hand occludes clamp
+
+0:26
+Hand occludes flat retractor, clamp, clamp, clamp
+",
+[TISSUES] RU-1040_Clip_1m03s_Synced,30 sec,AB,"0:00 – 0:01
+Hand occludes forceps, needle driver, tip of a clamp, flat retractor, second clamp
+
+0:02
+Thumb occludes two clamps, flat retractor
+
+0:06 – 0:09
+Thumb occludes forceps, tip of a clamp
+
+0:10 – 0:12
+Needle driver occludes clamp
+
+0:13 – 0:17
+Forceps occludes tip of a clamp
+
+0:18
+Finger occludes tip of a clamp
+
+0:26 – 0:30
+Hand occludes small retractor, flat retractor, forceps, needle driver","Field of View (Overview)
+
+Flat retractor (baseline present, arguably partially occluded much of the time)
+
+Two clamps
+
+Needle driver
+
+Forceps
+
+Two surgeons working"
+[TISSUES] RU-1040_Clip_18m47s_Synced,30 sec,AB,"0:05
+Hand occludes needle driver, needle
+","Needle driver
+
+Needle
+
+Forceps"
+[TISSUES] RU-1042_Clip_48m14s_Synced,30 sec,AB,"0:00 – 0:01
+Clamp, needle driver, and needle occlude each other (mutual tool occlusion)
+
+0:05 – 0:06
+Hand occludes tip of a clamp
+
+0:12
+Clamp occludes retractor
+
+0:13 – 0:16
+Thumb occludes clamp and needle driver
+
+0:19
+Clamp or hand occludes tip of needle driver
+
+0:21 – 0:24
+Fingers occlude retractor
+
+0:29 – 0:30
+Clamp occludes needle driver
+","Field of View (Overview)
+
+Clamp
+
+Needle driver
+
+Needle
+
+Retractor"
+RU-1042_Clip_08m15s_Synced,30 sec,AB,"0:00
+Finger occludes clamp
+
+0:01 – 0:02
+Fingers occlude two clamps
+
+0:03 – 0:05
+Fingers occlude two clamps, forceps, needle driver complex
+
+0:06
+Needle driver complex occludes one clamp; finger occludes the other clamp
+
+0:08 – 0:14
+Hand occludes two clamps, flat retractor
+
+0:17
+Fingers occlude two clamps
+","Bright lighting significantly reduces visibility.
+
+Retractor + hand + glare together make it difficult to assess tissue and tool interaction."
+RU-1029_Anesthesia_Pole_clip_2m45s,30 sec,AB,"0:01 – 0:05
+Tissue occludes needle driver complex, forceps
+
+0:05 – 0:06
+Hand occludes needle driver complex
+
+0:07
+Hand occludes flat retractor
+
+0:09 – 0:14
+Hand and bright light occlude retractor
+
+0:19 – 0:22
+Tissue and hand occlude needle driver complex
+
+0:23 – 0:24
+Hand occludes both retractors
+
+0:27 – 0:28
+Needle driver complex occludes retractor
+","There is bright light on the patient’s torso, which makes the wound difficult to see due to both glare and camera distance."
+RU-1026_Anesthesia_Pole_clip_11m40s,30 sec,AB,"0:00 – 0:01
+Hand occludes sponge.
+
+0:06
+Hand occludes sponge, tissue.
+
+0:07
+Hand occludes surgeon’s hand (tool)",
+RU-1024_Tripod_Clip2,30 sec,AB,"0:05 – 0:30
+Back occludes the entire field of view",Complete uncertainty as to whether any tissue interaction is occurring from 5 sec - 30 sec. 
+capt1_20250407-125030_clip_28m45s,30 sec,AB,"0:11 – 0:13
+Hand occludes forceps, needle driver complex
+
+0:17 – 0:22
+Thumb occludes tip of forceps
+",
+capt1_20250407-125030_clip_17m30s_synced,30 sec,AB,"0:19
+Forceps occludes retractor.
+
+0:25 – 0:26
+Forceps occludes retractor.","The back portion of the wound is particularly hard to visualize because of the combination of light, distance, and obstruction."
+capt1_20250407-125030_clip_33m45s_FIXED,30 sec,AB,"0:11 – 0:12
+Fingers occlude forceps.
+
+0:15
+Finger occludes forceps and needle driver complex.",Tissue remains clearly visible with only minimal hand presence.
+[TISSUES] RU-1024_Tripod_30sec_Clip,30 sec,AB,"0:07
+Arm occludes the needle driver, needle.
+
+0:19 – 0:20
+Shoulder occludes needle driver, needle, forceps.
+
+0:28
+Thumb briefly occludes needle driver, needle and forceps.","There appear to be two wounds: the primary wound in view and a second site (with a tube entering the flesh) that remains off-camera. A surgeon appears to be stitching at the second wound, but this is not visible due to the camera angle."
+[TISSUES] RU-1040_Clip_10m46s_Synced,30 sec,AB,"0:08
+Hand occludes flat retractor, tip of retractor, tip of forceps.
+
+0:09
+Shoulder occludes forceps; hand occludes both retractors.
+
+0:11 – 0:16
+Arm occludes forceps, both retractors.
+
+0:19
+Needle driver occludes forceps.
+
+0:20 – 0:24
+Needle driver occludes flat retractor.
+
+0:28
+Sponge occludes retractor.
+",
+[TISSUES] RU-1042_Clip_30m38s_Synced,30 sec,AB,"0:03 – 0:06
+Hand occludes retractor, retractor
+
+0:08
+Fingers occlude suction
+
+0:15 – 0:20
+Hand occludes retractor, retractor, forceps
+
+0:20 – 0:29
+Hand occludes retractor, retractor, forceps, needle driver, needle
+",
+[TISSUES] RU-1050_Clip_35m25s_Synced,30 sec,AB,"0:15 – 0:16
+Sponge and hand occlude retractor
+
+0:20 – 0:22
+Hand and shadow occlude wound
+
+0:23
+Shoulder occludes retractor
+
+0:23 – 0:30
+Hand occludes retractor
+",
+RU-1050_Clip_42m59s_Synced,30 sec,AB,"0:02 – 0:04
+Hand occludes retractor, forceps
+
+0:05 – 0:15
+Tissue occludes needle driver complex
+
+0:09 – 0:14
+Hand occludes forceps, retractor, needle driver complex
+
+0:15
+Retractor occluded
+
+0:18
+Retractor occluded
+
+0:25 – 0:26
+Tissue occludes needle driver complex
+
+0:27
+Tissue occludes forceps, needle driver complex
+
+0:28 – 0:30
+Hand occludes retractor; tissue occludes forceps, needle driver complex
+",
+RU-A1037_Clip_15m10s_Synced,30 sec,AB,"0:00 – 0:04
+Shoulder occludes field of view (two tool–tissue interactions likely blocked)
+
+0:05 – 0:07
+Hand occludes tool–tissue interactions
+
+0:08 – 0:23
+Arm occludes field of view
+
+0:26 – 0:30
+Hand and arm occlude retractor
+",
+RU-A1048_Clip_18m59s_Synced,30 sec,AB,"0:00 – 0:01
+Bright light occludes needle–syringe complex
+
+0:04 – 0:06
+Arm occludes needle–syringe complex
+
+0:10 – 0:12
+Arm occludes needle–syringe complex
+",
+RU-A1048_Clip_9m01s_Synced,30 sec,AB,"0:02
+Hand occludes retractor, forceps, needle driver complex
+
+0:09 – 0:14
+Hand and arm occlude forceps, retractor
+
+0:19 – 0:20
+Forceps occludes retractor
+
+0:22
+Forceps occludes retractor
+
+0:24
+Needle driver complex occludes retractor
+
+0:28 – 0:30
+Wrist occludes forceps, retractor
+",
+RU-A1037_Clip_23m02s_Synced,30 sec,AB,"0:07
+Staple gun occludes forceps, forceps
+
+0:15 – 0:16
+Staple gun occludes forceps, forceps
+
+0:17 – 0:20
+Bright light occludes forceps, forceps
+
+0:24
+Hand occludes forceps, forceps",Bright light significantly reduces visibility of tools and tissue throughout the clip.
+RU-1052_Tripod_Video_Clip_09m10s_ENCORD_READY,30 sec,AB,"0:01 – 0:02
+Hands occlude other hands (tools)
+
+0:05 – 0:06
+Left hand occludes right hand; right hand occludes left hand (tool)
+
+0:11
+Hands occlude sponge
+
+0:18 – 0:20
+Hands occluded by irrigator bucket, sponge
+
+0:21 – 0:30
+Right hand occludes left hand (tool)
+",Irrigation step. Hands being used as tools. Could be confusing. 
+RU-1058_Anesthesia_Pole_Video_Clip_02m40s_ENCORD_READY,30 sec,AB,"0:00 – 0:02
+Finger occludes tip of forceps
+
+0:01
+Forceps occludes tip of retractor
+
+0:16
+Hand occludes tip of flat retractor
+
+0:27
+Forceps occludes tip of flat retractor
+",
+RU-1058_Anesthesia_Pole_Video_Clip_09m01s_ENCORD_READY,30 sec,AB,"0:17 – 0:22
+Needle driver complex occludes flat retractor.",
+RU-1058_Anesthesia_Pole_Video_Clip_20m41s_ENCORD_READY,30 sec,AB,"0:00 – 0:01
+Flat retractor occludes retractor, needle driver, forceps
+
+0:02
+Flat retractor occludes retractor
+
+0:03
+Flat retractor occludes retractor, suction
+
+0:05 – 0:07
+Flat retractor occludes forceps, retractor
+
+0:08 – 0:20
+Flat retractor occludes retractor, needle driver, needle driver complex
+
+0:21 – 0:28
+Head occludes flat retractor, retractor, needle driver complex
+
+0:29 – 0:30
+Flat retractor occludes retractor, needle driver complex
+",Flat retractor (noted to remain at a 90° angle throughout clip)
+RU-1052_Anesthesia_Pole_Clip_00m9s_ENCORD_READY,30 sec,AB,"0:09 – 0:19
+Hand occlude forceps, electrocautery.
+
+0:21
+Fingers occlude forceps.","Bright lighting causes glare, making it difficult to clearly see some of the tools."
+RU-1052_Anesthesia_Pole_Clip_31m39s_ENCORD_READY,30 sec,AB,"0:00 – 0:07
+Arm and hand occlude flat retractor
+
+0:11
+Hand occludes flat retractor, retractor
+
+0:12 – 0:14
+Arm occludes flat retractor, retractor, needle driver complex
+
+0:18 – 0:19
+Arm occludes flat retractor, retractor
+
+0:20 – 0:23
+Arm occludes flat retractor, retractor, needle driver complex, forceps
+
+0:30
+Retractor occluded
+",
+RU-1052_Tripod_Video_Clip_00m01s_ENCORD_READY,30 sec,AB,"0:07 – 0:11
+Maroon object (likely skin) occludes field of view
+
+0:12 – 0:13
+Bright light occludes wound/tissue
+","From 0:23 onward, the surgeon’s hands are actively being used as tools. The wound is obscured, but this should not be categorized as occlusion."
+RU-1052_Anesthesia_Pole_Clip_09m10s_ENCORD_READY,30 sec,AB,"0:03
+Hands occlude sponge
+
+0:05
+Hands occlude sponge
+
+0:14
+Hands occlude sponge
+
+0:17
+Hands occlude sponge
+
+0:21
+Hands occlude sponge
+
+0:22 – 0:23
+Bright light occludes finger
+","Bright light reduces visibility during the second half of the clip, making it difficult to distinguish tissue clearly"
+Appendicitis_11min30sec_Synced,30 sec,AB,No occlusion,"At 0:03, the video appears to fast-forward."
+Tummy_Tuck_random2min_resynced,Clip,AB,"0:00 – 0:14
+Field of view blurry/grainy, tool–tissue interactions indistinguishable
+
+0:19 – 0:24
+Artificial banner occludes clamp
+
+0:27
+Needle driver complex occludes clamp
+
+0:29 – 0:30
+Hands occlude clamp
+
+0:37
+Shadow occludes clamp
+
+0:38
+Needle driver complex occludes clamp
+
+0:39 – 0:42
+Shadow occludes clamp
+
+0:47
+Needle driver complex occludes clamp
+
+1:14 – 1:16
+Needle driver complex occludes clamp
+
+1:19 – 1:23
+Needle driver complex occludes clamp
+
+1:36 – 1:38
+Clamp occluded due to absence of illumination
+
+1:40 – 1:41
+Hand occludes clamp
+","Video quality extremely poor: blurry and grainy.
+
+Multiple video skips noted (14s, 19s, 24s), jumping to different procedure segments.
+
+Artificial banner at bottom of screen creates non-surgical occlusion.
+
+Likely captured via head-mounted camera, given bouncing light consistent with surgeon’s head movement.
+
+Video skips to a new part of the procedure at 1:14.
+
+“No light” occlusion is distinct from shadow — total loss of visibility."
+Male_Breast_Reduction_random2min_resynced_clip1,Clip,AB,"1:01
+Forceps occludes needle driver complex.
+
+1:43 – 1:51
+Hand occludes forceps.",
+RU-1067_Anesthesia_Pole_clip_12m34s,Clip,AB,"0:00
+Hand occludes flat retractor.",
+Cedars_2_Synced_Last50min_Clip30s,Clip,AB,"0:04 – 0:11
+Deep tissue occludes needle driver complex.
+
+0:15 – 0:22
+Deep tissue occludes needle driver complex, forceps
+
+0:27
+Hand and sponge occlude retractor, retractor, retractor",
+RU-A1037_Clip_20m04s_Synced,Clip,AB,no occlusion,"Bright light makes it difficult, but not impossible, to see occlusion"
+RU-A1020_Clip_1m39s_Synced,Clip,AB,"0:10 – 0:13
+Hand occludes flat retractor
+
+0:18
+Curtain (blanket??) occludes retractor
+
+0:19
+Arm occludes retractor
+
+0:20 – 0:25
+Hand occludes suction
+
+0:25
+Hand holding flat retractor occludes retractor
+
+0:27 – 0:28
+Hand and flat retractor occlude retractor
+",
+RU-1058_Anesthesia_Pole_Video_Clip_39m43s_ENCORD_READY,Clip,AB,"0:25 – 0:28
+Hand occludes forceps.
+
+0:29 – 0:30
+Body occludes entire field of view.",
+RU-1058_Tripod_Video_Clip_09m01s_ENCORD_READY,Clip,AB,"0:00
+Tissue occludes forceps, needle driver complex; thumb occludes flat retractor
+
+0:01 – 0:30
+Thumb occludes flat retractor–wound interaction
+
+0:07 – 0:08
+Needle driver complex occludes forceps
+
+0:27 – 0:28
+Hand occludes flat retractor
+
+0:28 – 0:30
+Sponge occludes flat retractor
+",
+RU-1058_Tripod_Video_Clip_02m40s_ENCORD_READY,Clip,AB,"0:00 – 0:03
+Flat retractor occludes needle driver complex, possible forceps; hand contributes to occlusion
+
+0:12 – 0:19
+Hand occludes forceps, needle driver complex
+
+0:19 – 0:20
+Flat retractor occludes forceps, needle driver complex
+
+0:21
+Flat retractor occludes forceps
+",
+RU-A1037_Clip_17m52s_Synced,Clip,AB,"0:00
+Bright light occludes sponge 
+
+0:01 – 0:02
+Sponge and hand occlude syringe, suction
+
+0:03
+Sponge occludes syringe, suction
+
+0:04
+Sponge occludes syringe
+
+0:06 – 0:18
+Bright light occludes sponge, hand (tool)
+
+0:28
+Hand occludes syringe
+",
+Tummy_Tuck_random2min_resynced_clip2,Clip,AB,"1:50
+Hand occludes needle driver complex.","1:21 – 2:00: On-screen pop-up (“before and after tummy tuck” advertisement) appears repeatedly. It does not fully block tool–tissue interactions but comes close to interfering with visibility.
+
+Overall, video quality is unusually good; minimal occlusion compared to typical clips."
+Mastectomy_Reconstruction_2min_clip,Clip,AB,no occlusion,Several times in the video where it skipped ahead to different parts of the procedure
+capt1_20250407-125030_synced_noaudio,Full,,n/a,
+capt1_20250407-125030_trimmed_synced,Full,,n/a,
+capt1_20250523-135226_synced,Full,,n/a,
+capt1_20250612-193210_ROTATED180,Full,AB,n/a,
+Cedars_1_fixed,Full,,n/a,
+Cedars_2_Synced_Last50min,Full,,n/a,
+Colostomia (fechamento)- Colostomy (closing),Full,,n/a,
+Exploratory_Laparotomy_Corrected,Full,,n/a,
+Grid_Iron_Closure_Corrected,Full,,n/a,
+Karydakis_Flap_Corrected,Full,,n/a,
+Laryngeal_Thyroidectomy_Corrected,Full,,n/a,
+Learn_How_To_Suture_trimmed,Full,,n/a,
+Mastectomy_Reconstruction_Corrected,Full,,n/a,
+Pilonidal_Sinus_Corrected,Full,,n/a,
+RU-1003_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1011_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1012_Anesthesia_Pole_CFR_NoAudio,Full,,n/a,
+RU-1021_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1022_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1023_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1024_Anesthesia_Pole_Synced,Full,,n/a,
+RU-1026_Anesthesia_Pole_Video_Synced_Fast,Full,,n/a,
+RU-1028_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1028_Tripod_Synced_Fast,Full,,n/a,
+RU-1029_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1030_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1040_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1042_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1070_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1080_Anesthesia_Pole_Synced_Fast,Full,,n/a,
+RU-1080_Tripod_Stand_Synced,Full,,n/a,
+RU-A1016_Anesthesia_Pole_Synced,Full,,n/a,
+RU-A1020_Anesthesia_Pole_Synced,Full,,n/a,
+RU-A1023_Anesthesia_Pole_Synced,Full,,n/a,
+RU-A1037_Anesthesia_Pole_Synced,Full,,n/a,
+RU-A1041_Anesthesia_Pole_Synced,Full,AB,n/a,
+RU-A1048_Anesthesia_Pole_Synced,Full,,n/a,
+RU-A1096_Anesthesia_Pole_Synced,Full,,n/a,
+Tummy_Tuck_Corrected,Full,,n/a,
+[TISSUES] RU-1118_Anesthesia_Pole_Clip_13m56s_FIXED,Clip,,,
+[TISSUES] RU-1121_Anesthesia_Pole_Clip_6m09s_FIXED,Clip,,,
+[TISSUES] RU-1118_Anesthesia_Pole_Clip_8m17s_FIXED,Clip,,,
+[TISSUES] RU-1125_Anesthesia_Pole_clip_0m0s,Clip,,,
+[TISSUES] RU-1125_Anesthesia_Pole_clip_23m22s,Clip,,,
